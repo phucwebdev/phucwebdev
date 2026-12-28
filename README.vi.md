@@ -2,7 +2,30 @@
 
 Mình là Phúc. Mình làm sản phẩm AI trọn vẹn từ đầu đến cuối: tìm hiểu khách hàng cần gì, huấn luyện hoặc tinh chỉnh mô hình, rồi viết API và ứng dụng. Mình bắt đầu từ robot thi đấu thời cấp ba, hiện học An toàn thông tin tại Học viện Kỹ thuật Mật mã và đi làm lập trình viên.
 
-[LinkedIn](https://www.linkedin.com/in/tmhpprofile2801) &nbsp;·&nbsp; [aimatching.com.vn](https://aimatching.com.vn) &nbsp;·&nbsp; [English](README.md)
+<a href="https://www.linkedin.com/in/tmhpprofile2801"><img src="assets/link-linkedin.svg" height="34" alt="LinkedIn"></a> <a href="https://aimatching.com.vn"><img src="assets/link-website.svg" height="34" alt="aimatching.com.vn"></a> <a href="https://codeforces.com/profile/hoanphuc135"><img src="assets/link-codeforces.svg" height="34" alt="Codeforces"></a> <a href="README.md"><img src="assets/link-lang_en.svg" height="34" alt="English"></a>
+
+## Tech stack
+
+<p><b>AI</b><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-python-dark.svg"><img src="assets/stack-python-light.svg" width="92" alt="Python"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-pytorch-dark.svg"><img src="assets/stack-pytorch-light.svg" width="92" alt="PyTorch"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-huggingface-dark.svg"><img src="assets/stack-huggingface-light.svg" width="92" alt="Hugging Face"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-qwen-dark.svg"><img src="assets/stack-qwen-light.svg" width="92" alt="Qwen"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-ultralytics-dark.svg"><img src="assets/stack-ultralytics-light.svg" width="92" alt="YOLO"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-mediapipe-dark.svg"><img src="assets/stack-mediapipe-light.svg" width="92" alt="MediaPipe"></picture>
+</p>
+
+<p><b>Backend</b><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-fastapi-dark.svg"><img src="assets/stack-fastapi-light.svg" width="92" alt="FastAPI"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-django-dark.svg"><img src="assets/stack-django-light.svg" width="92" alt="Django"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-postgresql-dark.svg"><img src="assets/stack-postgresql-light.svg" width="92" alt="PostgreSQL"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-supabase-dark.svg"><img src="assets/stack-supabase-light.svg" width="92" alt="Supabase"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-firebase-dark.svg"><img src="assets/stack-firebase-light.svg" width="92" alt="Firebase"></picture>
+</p>
+
+<p><b>Web và mobile</b><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-typescript-dark.svg"><img src="assets/stack-typescript-light.svg" width="92" alt="TypeScript"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-javascript-dark.svg"><img src="assets/stack-javascript-light.svg" width="92" alt="JavaScript"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-react-dark.svg"><img src="assets/stack-react-light.svg" width="92" alt="React, Native"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-nextdotjs-dark.svg"><img src="assets/stack-nextdotjs-light.svg" width="92" alt="Next.js"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-tailwindcss-dark.svg"><img src="assets/stack-tailwindcss-light.svg" width="92" alt="Tailwind CSS"></picture>
+</p>
+
+<p><b>Robotics</b><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-openjdk-dark.svg"><img src="assets/stack-openjdk-light.svg" width="92" alt="Java"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-cplusplus-dark.svg"><img src="assets/stack-cplusplus-light.svg" width="92" alt="C++"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-arduino-dark.svg"><img src="assets/stack-arduino-light.svg" width="92" alt="Arduino"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-espressif-dark.svg"><img src="assets/stack-espressif-light.svg" width="92" alt="ESP32"></picture>
+</p>
+
+<p><b>Triển khai</b><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-docker-dark.svg"><img src="assets/stack-docker-light.svg" width="92" alt="Docker"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-kubernetes-dark.svg"><img src="assets/stack-kubernetes-light.svg" width="92" alt="Kubernetes"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-githubactions-dark.svg"><img src="assets/stack-githubactions-light.svg" width="92" alt="GitHub Actions"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-vercel-dark.svg"><img src="assets/stack-vercel-light.svg" width="92" alt="Vercel"></picture>
+</p>
+
 
 ## Dự án tiêu biểu
 
@@ -41,16 +64,6 @@ Code: [FTC 2025–2026](https://github.com/donguyenphu/FTC_2025-2026_code), [VEX
 - **Giải Ba** Hackathon Sinh viên
 - **Giải Ba** AI Sáng tạo trẻ, bảng Sinh viên, khu vực
 - **Giải Khuyến khích** Tin học trẻ Quốc gia
-
-## Công cụ
-
-| | |
-|:--|:--|
-| **AI** | Qwen, PhoBERT, YOLO, MediaPipe, OCR, Hugging Face, fine-tuning |
-| **Backend** | Python, FastAPI, Django, Postgres, Supabase, Firebase |
-| **Web và mobile** | TypeScript, JavaScript, React, Next.js, React Native |
-| **Robotics** | Java, C++, Arduino, ESP32, RoadRunner |
-| **Triển khai** | Docker, Kubernetes, CI/CD, phân tích yêu cầu |
 
 ## Học vấn
 
