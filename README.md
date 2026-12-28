@@ -4,7 +4,7 @@
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/typing-still.svg"><img src="assets/typing.svg" width="440" alt="Full-stack Developer, AI Developer, Business Analyst, FTC &amp; VEX V5 Programmer"></picture></p>
 
-<p><img src="assets/line.svg" width="100%" height="2" alt=""></p>
+<p><img src="assets/rule.svg" width="100%" height="2" alt=""></p>
 
 ### About Me
 
@@ -23,7 +23,7 @@
 </tr>
 </table>
 
-<p><img src="assets/line.svg" width="100%" height="2" alt=""></p>
+<p><img src="assets/rule.svg" width="100%" height="2" alt=""></p>
 
 ### <img src="assets/mailbox.png" width="28" height="28" alt=""> Connect With Me
 
@@ -33,7 +33,7 @@
 <a href="https://aimatching.com.vn"><img src="assets/website.svg" height="28" alt="Website: aimatching.com.vn"></a>
 </p>
 
-<p><img src="assets/line.svg" width="100%" height="2" alt=""></p>
+<p><img src="assets/rule.svg" width="100%" height="2" alt=""></p>
 
 ### <img src="assets/sparkles.png" width="28" height="28" alt=""> Tech Stack & Skills
 
@@ -94,7 +94,7 @@
 <img src="assets/ba.svg" height="28" alt="Business Analysis">
 </p>
 
-<p><img src="assets/line.svg" width="100%" height="2" alt=""></p>
+<p><img src="assets/rule.svg" width="100%" height="2" alt=""></p>
 
 ### CV Match
 
@@ -120,7 +120,7 @@ The project won [First Prize at the national STEMPETITION final, FPT Schools 202
    Nguyễn Hoàng Hiệp, **Trương Minh Hoàng Phúc**, Trần Minh Thư, Nguyễn Công Khải, Trương Vũ Tùng Long.<br>
    [*Tạp chí Thanh niên, Nghiên cứu khoa học*](https://thanhnienviet.vn/an-pham.htm), from p. 123.
 
-<p><img src="assets/line.svg" width="100%" height="2" alt=""></p>
+<p><img src="assets/rule.svg" width="100%" height="2" alt=""></p>
 
 ### Projects
 
@@ -149,6 +149,6 @@ The project won [First Prize at the national STEMPETITION final, FPT Schools 202
 - **Third Prize**, Young AI Creativity Contest, student division, regional round
 - **Consolation Prize**, National Young Informatics Contest (Tin học trẻ)
 
-<p><img src="assets/line.svg" width="100%" height="2" alt=""></p>
+<p><img src="assets/rule.svg" width="100%" height="2" alt=""></p>
 
 <p align="center"><i>"Best regards, Trương Minh Hoàng Phúc"</i></p>
